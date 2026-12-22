@@ -110,6 +110,22 @@ export default function Navbar() {
                 <span className={`text-white ${s.label === 'INFERENCE' ? 'text-[#4ade80]' : ''}`}>{s.value}</span>
               </motion.div>
             ))}
+            <motion.a
+              initial={{ opacity: 0, x: 20 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ delay: 0.9 }}
+              whileHover={{ scale: 1.05, borderColor: '#f43f5e', backgroundColor: '#f43f5e' }}
+              whileTap={{ scale: 0.95 }}
+              href="/resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-3 py-1.5 rounded border border-[#f43f5e] bg-[#f43f5e]/10 text-[#f43f5e] font-bold hover:bg-[#f43f5e] hover:text-white transition-all cursor-pointer flex items-center gap-2"
+            >
+              <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+              </svg>
+              <span>RESUME</span>
+            </motion.a>
             <motion.img
               initial={{ opacity: 0, scale: 0 }}
               animate={{ opacity: 1, scale: 1 }}
@@ -121,12 +137,29 @@ export default function Navbar() {
             />
           </div>
 
-          <motion.button
-            whileTap={{ scale: 0.9 }}
-            className="md:hidden p-1.5 text-[#888] hover:text-[#f43f5e]"
-          >
-            <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" /></svg>
-          </motion.button>
+          <div className="flex items-center gap-2 md:hidden">
+            <motion.a
+              initial={{ opacity: 0, scale: 0 }}
+              animate={{ opacity: 1, scale: 1 }}
+              whileHover={{ scale: 1.05 }}
+              whileTap={{ scale: 0.95 }}
+              href="/resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-3 py-1.5 rounded border border-[#f43f5e] bg-[#f43f5e]/10 text-[#f43f5e] font-bold hover:bg-[#f43f5e] hover:text-white transition-all cursor-pointer flex items-center gap-2 text-[10px]"
+            >
+              <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+              </svg>
+              <span>RESUME</span>
+            </motion.a>
+            <motion.button
+              whileTap={{ scale: 0.9 }}
+              className="p-1.5 text-[#888] hover:text-[#f43f5e]"
+            >
+              <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" /></svg>
+            </motion.button>
+          </div>
         </div>
       </div>
     </motion.nav>
