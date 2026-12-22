@@ -1,4 +1,4 @@
-import { ArrowRight, Mail, Github, Linkedin, Phone } from 'lucide-react';
+import { ArrowRight, Mail, Github, Linkedin, Phone, Download } from 'lucide-react';
 import { motion } from 'framer-motion';
 
 const SOCIALS = [
@@ -233,6 +233,17 @@ export default function Hero() {
                       </motion.span>
                     </div>
                     <span className="text-[10px] font-mono text-[#f43f5e] uppercase tracking-wider">multi-modal neural synthesis</span>
+                    <motion.a
+                      href="/resume.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      whileHover={{ scale: 1.05 }}
+                      whileTap={{ scale: 0.95 }}
+                      className="mt-3 w-full flex items-center justify-center gap-2 px-4 py-2 rounded-lg border border-[#f43f5e] bg-[#f43f5e]/10 text-[#f43f5e] font-bold hover:bg-[#f43f5e] hover:text-white transition-all cursor-pointer text-[10px] uppercase tracking-wider"
+                    >
+                      <Download className="w-3 h-3" />
+                      <span>Download Resume</span>
+                    </motion.a>
                   </div>
                 </div>
               </div>
